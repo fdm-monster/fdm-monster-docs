@@ -2803,14 +2803,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify/react@npm:6.0.4":
-  version: 6.0.4
-  resolution: "@iconify/react@npm:6.0.4"
+"@iconify/react@npm:6.0.5":
+  version: 6.0.5
+  resolution: "@iconify/react@npm:6.0.5"
   dependencies:
     "@iconify/types": "npm:^2.0.0"
   peerDependencies:
     react: ">=18.0.0"
-  checksum: 10c0/9c1c7389e8a14156c0a76ca6d696e7223ce2dc6a11d02a46dce805914c32d475a887f09e309f8b30e39a62b05871be96eeec2b5aa5961076af88cc7bfcc4b181
+  checksum: 10c0/f6e277b9a46c31fbdbf439ebb9df6a1752f99bf8de3b273a0153d0557e5b6ec84d655af028ae59966c2b476c89f147e3873edecac8f4f35bf16e712db95cfbc5
   languageName: node
   linkType: hard
 
@@ -6565,7 +6565,7 @@ __metadata:
     "@docusaurus/theme-search-algolia": "npm:3.10.2"
     "@docusaurus/tsconfig": "npm:3.10.2"
     "@docusaurus/types": "npm:3.10.2"
-    "@iconify/react": "npm:6.0.4"
+    "@iconify/react": "npm:6.0.5"
     "@types/react": "npm:19.3.0"
     clsx: "npm:2.1.1"
     markdownlint-cli2: "npm:0.24.1"
